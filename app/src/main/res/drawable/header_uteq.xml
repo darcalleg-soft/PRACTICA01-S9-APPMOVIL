@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo institucional: franjas diagonales en los verdes de la UTEQ. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="200dp"
+    android:viewportWidth="300"
+    android:viewportHeight="200">
+    <path android:fillColor="#FFF4F6F3" android:pathData="M0,0h300v200h-300z" />
+    <path android:fillColor="@color/uteq_verde" android:pathData="M0,0L30,0L130,200L0,200z" />
+    <path android:fillColor="@color/uteq_verde_claro" android:pathData="M30,0L80,0L125,165L130,200z" />
+    <path android:fillColor="#FF2E9E3E" android:pathData="M125,165L150,75L130,200z" />
+    <path android:fillColor="@color/uteq_verde_oscuro" android:pathData="M150,75L300,200L130,200z" />
+    <path android:fillColor="#FF13A05A" android:pathData="M175,95L300,200L200,200L130,200z" />
+    <path android:fillColor="@color/uteq_dorado" android:pathData="M210,40h85v4h-85z" />
+</vector>

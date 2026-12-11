@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta institucional UTEQ -->
+    <color name="uteq_verde">#FF1B8A3C</color>
+    <color name="uteq_verde_oscuro">#FF0B6B2B</color>
+    <color name="uteq_verde_claro">#FF8CCB3F</color>
+    <color name="uteq_dorado">#FFC9A227</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

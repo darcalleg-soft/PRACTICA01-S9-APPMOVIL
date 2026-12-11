@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Navigation View UTEQ</string>
+    <string name="nombre_usuario">Darwin</string>
+    <string name="foto_perfil">Foto de perfil</string>
+    <string name="fondo_cabecera">Fondo institucional UTEQ</string>
+
+    <!-- Títulos de los destinos (labels del nav_graph y opciones del menú) -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_productos">Productos</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_revistas">Revistas UTEQ</string>
+    <string name="menu_videos">Videos UTEQ</string>
+    <string name="menu_tiktok">TikTok UTEQ</string>
+    <string name="titulo_detalle">Detalle del cliente</string>
+
+    <!-- Contenido de los fragments -->
+    <string name="texto_inicio">INICIO</string>
+    <string name="texto_clientes">CLIENTES</string>
+    <string name="texto_productos">PRODUCTOS</string>
+    <string name="texto_noticias">NOTICIAS UTEQ</string>
+    <string name="texto_revistas">REVISTAS UTEQ</string>
+    <string name="texto_videos">VIDEOS UTEQ</string>
+    <string name="texto_tiktok">TIKTOK UTEQ</string>
+    <string name="texto_detalle">Detalle del Cliente</string>
+    <string name="btn_ver_detalles">Ver Detalles</string>
+    <string name="btn_volver_inicio">Volver a Inicio</string>
+
+    <!-- Toolbar -->
+    <string name="action_info">Información</string>
+    <string name="mensaje_info">Práctica NavigationView · UTEQ</string>
+</resources>

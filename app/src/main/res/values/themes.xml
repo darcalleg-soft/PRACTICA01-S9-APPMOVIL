@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NoActionBar: la barra superior es la MaterialToolbar del layout. -->
+    <style name="Theme.MiApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorSecondary">@color/uteq_dorado</item>
+    </style>
+</resources>
