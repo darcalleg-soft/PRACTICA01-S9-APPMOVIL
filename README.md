@@ -30,6 +30,28 @@ Aplicaciones Móviles · Unidad 2 · Tema 8. Una sola Activity con `MaterialTool
 | Rotar pantalla | Se conserva Detalle (`07_rotacion_detalle.png`) | El `NavHostFragment` restaura su pila; no se reinstala el fragment inicial |
 | Volver a Inicio | Regresa sin duplicar Inicio (`08_volver_inicio.png`) | `popBackStack(R.id.homeFragment, false)` en `DetalleFragment` |
 
+## Capturas
+
+<table>
+  <tr>
+    <td align="center"><img src="capturas/01_inicio.png" width="200" alt="Inicio"><br><b>1. Abrir la app</b><br>Inicio como destino inicial</td>
+    <td align="center"><img src="capturas/02_menu.png" width="200" alt="Menú lateral"><br><b>2. Menú ☰</b><br>Cabecera, iconos e Inicio resaltado</td>
+    <td align="center"><img src="capturas/03_clientes.png" width="200" alt="Clientes"><br><b>3. Clientes</b><br>Cambia fragment, título y selección</td>
+    <td align="center"><img src="capturas/04_detalle.png" width="200" alt="Detalle del cliente"><br><b>4. Clientes → Detalle</b><br>Flecha ← en la Toolbar</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="capturas/05_atras_clientes.png" width="200" alt="Atrás vuelve a Clientes"><br><b>5. Atrás en Detalle</b><br>Vuelve a Clientes</td>
+    <td align="center"><img src="capturas/06_atras_cierra_menu.png" width="200" alt="Atrás cierra el menú"><br><b>6. Atrás con menú abierto</b><br>Solo cierra el panel</td>
+    <td align="center"><img src="capturas/08_volver_inicio.png" width="200" alt="Volver a Inicio"><br><b>8. Volver a Inicio</b><br>Sin duplicar Inicio en la pila</td>
+    <td></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="capturas/07_rotacion_detalle.png" width="640" alt="Detalle tras rotar la pantalla"><br>
+  <b>7. Rotar pantalla</b> — se conserva el fragment Detalle
+</p>
+
 Los insets edge-to-edge se aplican al `main_content` con `ViewCompat.setOnApplyWindowInsetsListener`.
 
 > Personalización: cambia tu nombre en `strings.xml` (`nombre_usuario`) y reemplaza `res/drawable/me.xml`
